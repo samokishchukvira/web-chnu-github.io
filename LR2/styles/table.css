@@ -1,0 +1,154 @@
+body {
+    background-color: #f7f2ff; 
+    color: #222;
+    font-family: "Lucida Sans", Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #4b2e83; 
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+.back-button {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.back-button a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #e6e0f8;       
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    color: #4b2e83;                  
+    font-family: "Trebuchet MS", sans-serif;
+    border: 2px solid #c8b7e8;       
+    transition: 0.2s ease;
+}
+
+.back-button a:hover {
+    background-color: #d8c8ff;       
+    color: #2d1b55;
+    transform: translateY(-2px);
+}
+
+table.my-table {
+    border-collapse: collapse;
+    margin: 30px auto;
+    width: 85%;
+    background-color: #ffffff;
+    box-shadow: 0 0 12px rgba(120, 80, 160, 0.25);
+}
+
+table.my-table caption {
+    font-size: 1.6em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #5a3ba6;
+    font-family: "Garamond", serif;
+}
+
+table.my-table th,
+table.my-table td {
+    border: 2px solid #4b2e83;
+    padding: 10px;
+    text-align: center;
+}
+
+.row-header-1 {
+    background-color: #E6E6FA;
+    font-family: "Palatino", serif;
+}
+.row-header-2 {
+    background-color: #D8BFD8;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+.pair {
+    background-color: #F3E5F5;
+    font-family: "Comic Sans MS", cursive;
+}
+
+.math { 
+    background-color: #e4c1ff;
+    font-family: "Times New Roman";
+}
+.prog { 
+    background-color: #c8ffd8;
+    font-family: "Courier New";
+}
+.phys { 
+    background-color: #d9a0d9;
+    font-family: "Verdana";
+}
+.eng { 
+    background-color: #faf7ff;
+    font-family: "Georgia";
+}
+.algebra { 
+    background-color: #bb89e0;
+    font-family: "Tahoma";
+}
+
+.info { 
+    background-color: #d6ffe8;
+    font-family: "Verdana";
+}
+.linear { 
+    background-color: #ede9ff;
+    font-family: "Garamond";
+}
+
+.lab-prog { 
+    background-color: #d4b1e6;
+    font-family: "Courier New";
+}
+
+.p3.sport { 
+    background-color: #e0c0ff;
+    font-family: "Comic Sans MS";
+}
+.p3.hist { 
+    background-color: #f4d0ff;
+    font-family: "Times New Roman";
+}
+.p3.soc { 
+    background-color: #f7f3ff;
+    font-family: "Georgia";
+}
+
+.p4.anal { 
+    background-color: #caa2ff;
+    font-family: Tahoma;
+}
+.p4.db { 
+    background-color: #f7defc;
+    font-family: Verdana;
+}
+.p4.net { 
+    background-color: #fefbff; 
+    font-family: "Courier New";
+}
+.p4.pract { 
+    background-color: #dfc0ff;
+    font-family: "Palatino";
+}
+.p4.self { 
+    background-color: #e7c9ff;
+    font-family: Georgia;
+}
+
+.p4.anal2 { 
+    background-color: #d8b4e6;
+    font-family: "Times New Roman";
+}
+.p4.db2 { 
+    background-color: #b3a6ff;
+    font-family: Tahoma;
+}
+.p4.net2 { 
+    background-color: #f1d9ff;
+    font-family: Verdana;
+}

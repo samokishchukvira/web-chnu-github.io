@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 2 – таблиця</title>
+    <link rel="stylesheet" href="styles/table.css">
+</head>
+
+<body>
+
+    <h1>Мій навчальний розклад</h1>
+
+    <div class="back-button">
+        <a href="index.html">← Повернутися на головну сторінку</a>
+    </div>
+
+
+    <table class="my-table">
+        <caption>Розклад занять</caption>
+
+        <tr class="row-header-1">
+            <th rowspan="2">№ пари</th>
+            <th colspan="5">День тижня</th>
+        </tr>
+
+        <tr class="row-header-2">
+            <th>Понеділок</th>
+            <th>Вівторок</th>
+            <th>Середа</th>
+            <th>Четвер</th>
+            <th>Пʼятниця</th>
+        </tr>
+
+        <tr>
+            <th class="pair">1</th>
+            <td class="p1 math">Вища математика</td>
+            <td class="p1 prog">Програмування</td>
+            <td class="p1 phys">Фізика</td>
+            <td class="p1 eng">Іноземна мова</td>
+            <td class="p1 algebra">Алгебра</td>
+        </tr>
+
+        <tr>
+            <th class="pair">2</th>
+            <td class="p2 info">Інформатика</td>
+            <td class="p2 math">Вища математика</td>
+            <td class="p2 prog">Програмування</td>
+            <td class="p2 phys">Фізика</td>
+            <td class="p2 linear">Лінійна алгебра</td>
+        </tr>
+
+        <tr>
+            <th class="pair">3</th>
+            <td class="lab-prog" colspan="2">Лабораторна з програмування</td>
+            <td class="p3 sport">Фізкультура</td>
+            <td class="p3 hist">Історія</td>
+            <td class="p3 soc">Соціологія</td>
+        </tr>
+
+        <tr>
+            <th class="pair" rowspan="2">4</th>
+            <td class="p4 anal">Математичний аналіз</td>
+            <td class="p4 db">Бази даних</td>
+            <td class="p4 net">Комп’ютерні мережі</td>
+            <td class="p4 pract" rowspan="2">Практика</td>
+            <td class="p4 self" rowspan="2">Самостійна робота</td>
+        </tr>
+
+        <tr>
+            <td class="p4 anal2">Математичний аналіз (практ.)</td>
+            <td class="p4 db2">Бази даних (практ.)</td>
+            <td class="p4 net2">Комп’ютерні мережі (лаб.)</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

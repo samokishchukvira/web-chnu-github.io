@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 5 — Додавання css-стилів</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Реєстрація нового користувача</h1>
+
+    <form action="" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="form_id" value="user_registration_form">
+
+        <label for="lname">Прізвище:</label>
+        <input type="text" id="lname" name="lname" required>
+
+        <label for="fname">Ім’я:</label>
+        <input type="text" id="fname" name="fname" required>
+
+        <label for="password">Пароль:</label>
+        <input type="password" id="password" name="password" required>
+
+        <label>Стать:</label>
+        <div class="inline">
+            <input type="radio" id="male" name="gender" value="Чоловіча" checked>
+            <label for="male">Чоловіча</label>
+        </div>
+        <div class="inline">
+            <input type="radio" id="female" name="gender" value="Жіноча">
+            <label for="female">Жіноча</label>
+        </div>
+
+        <label>Хочу отримувати:</label>
+        <div class="inline">
+            <input type="checkbox" id="news" name="subscriptions[]" value="news" checked>
+            <label for="news">Новини</label>
+        </div>
+        <div class="inline">
+            <input type="checkbox" id="offers" name="subscriptions[]" value="offers">
+            <label for="offers">Спецпропозиції</label>
+        </div>
+
+        <label for="color">Улюблений колір інтерфейсу:</label>
+        <input type="color" id="color" name="color" value="#3366ff">
+
+        <label for="birthdate">Дата народження:</label>
+        <input type="date" id="birthdate" name="birthdate">
+
+        <label for="with_tz">Дата й час (з часовим поясом):</label>
+        <input type="datetime" id="with_tz" name="with_tz">
+
+        <label for="meeting">Локальна дата й час:</label>
+        <input type="datetime-local" id="meeting" name="meeting">
+
+        <label for="email">Електронна пошта:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Телефон:</label>
+        <input type="tel" id="phone" name="phone" placeholder="+38(0__)___-__-__">
+
+        <label for="site">Посилання на сайт / профіль:</label>
+        <input type="url" id="site" name="site" placeholder="https://example.com">
+
+        <label for="start_month">Місяць початку навчання / роботи:</label>
+        <input type="month" id="start_month" name="start_month">
+
+        <label for="week">Тиждень року:</label>
+        <input type="week" id="week" name="week">
+
+        <label for="tickets">Кількість квитків:</label>
+        <input type="number" id="tickets" name="tickets" min="1" max="10" value="1">
+
+        <label for="notify_level">Частота сповіщень (0–10):</label>
+        <input type="range" id="notify_level" name="notify_level" min="0" max="10" value="5">
+
+        <label for="arrival_time">Бажаний час сповіщення:</label>
+        <input type="time" id="arrival_time" name="arrival_time">
+
+        <label for="avatar">Фото / аватар:</label>
+        <input type="file" id="avatar" name="avatar" accept="image/*">
+
+        <div class="buttons">
+            <input type="submit" value="Зареєструватися">
+            <input type="reset" value="Очистити">
+            <button class="img-button">Надіслати</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

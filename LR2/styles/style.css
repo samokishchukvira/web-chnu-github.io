@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  background-color: #111;
+}
+
+section {
+  padding: 100px 10%;
+}
+h1, h2, h3 {
+  margin: 0;
+  line-height: 1.1;
+}
+a {
+  color: #ff2d55;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.header {
+  height: 100vh;
+  background: url('../images/photo.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.header h1 {
+  font-size: 60px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px 40px;
+  border-radius: 20px;
+}
+.red-section {
+  background-color: #5f5f5f;
+  color: #fff;
+  flex-direction: column;
+}
+
+.red-section h2 {
+  font-size: 40px;
+  text-align: left;
+}
+.red-section p {
+    font-size: 25px;
+}
+.red-section li {
+        font-size: 25px;
+
+}
+.dark-section {
+  background: url('/images/photo.jpg') center/cover no-repeat;
+  background-blend-mode: multiply;
+  background-color: #000;
+  color: #fff;
+}
+
+.footer {
+  background-color: #000;
+  text-align: center;
+  padding: 40px;
+}
+
+img.profile {
+  border-radius: 50%;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}

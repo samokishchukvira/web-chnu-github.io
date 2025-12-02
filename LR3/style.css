@@ -1,0 +1,100 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 18px;
+    background: linear-gradient(135deg, #f4f9ff, #f7ecff);
+    color: #2f2f2f;
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #6e4fa3; 
+    text-shadow: 0 1px 3px rgba(140, 109, 190, 0.15);
+}
+
+
+.menu-container {
+    padding: 15px 20px;
+    background: #ffffffd9;
+    border-right: 2px solid #d7e8f0;
+    backdrop-filter: blur(4px);
+}
+
+.category {
+    font-weight: bold;
+    margin-top: 18px;
+    color: #5d3bab;
+    border-left: 4px solid #a88cff;
+    padding-left: 8px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 12px;
+    margin-top: 6px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: #4c2bb8;
+    font-size: 17px;
+    text-decoration: none;
+    padding: 4px 2px;
+    border-radius: 4px;
+    transition: 0.25s;
+}
+
+a:hover {
+    background: #e2dcff;
+    padding-left: 8px;
+    color: #311585;
+}
+
+hr {
+    margin: 18px 0;
+    border: none;
+    height: 1px;
+    background-color: #e4dfff;
+}
+
+.wrapper {
+    max-width: 760px;
+    margin: auto;
+    background: #ffffffee;
+    padding: 22px 28px;
+    border-radius: 10px;
+    border: 1px solid #e1d9ff;
+    backdrop-filter: blur(5px);
+
+    box-shadow: 0 3px 12px rgba(80, 40, 120, 0.12);
+}
+
+.info-box {
+    margin-top: 20px;
+    padding: 18px;
+    background: linear-gradient(135deg, #e6f9f3, #f0e7ff);
+    border-left: 6px solid #92d8c8; 
+    border-radius: 6px;
+}
+
+.info-box ul {
+    margin-top: 10px;
+    padding-left: 22px;
+    list-style: disc;
+}
+
+.info-box li {
+    margin-bottom: 6px;
+}
+
+
+noframes body {
+    padding: 25px;
+    text-align: center;
+}
